@@ -1,330 +1,366 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Etiqueta oficial de verificación de Google Search Console -->
-    <meta name="google-site-verification" content="Oalv7nxi7rMlwOZM8vcy4XKOyuL-mNbrIGVKC9UIhfY" />
-    <title>Ing. Jesús Enmanuel Terrones Ninahuamán | Nina Labs Consultoría Alimentaria Perú</title>
-    <meta name="description" content="Ing. Jesús Enmanuel Terrones Ninahuamán (CIP 407153) - Nina Labs Consultoría Perú. Capacitación y emisión de certificados sanitarios BPM, PHS, Inocuidad Alimentaria, Transporte y Manuales BPM, PHS y HACCP a nivel nacional.">
-    <meta name="keywords" content="Ing. Jesús Enmanuel Terrones Ninahuamán, Jesús Enmanuel Terrones Ninahuamán, Ing. Jesús Terrones, CIP 407153, Nina Labs, Nina Labs Consultoría Perú, certificado BPM, certificado PHS, manual BPM, manual PHS, plan HACCP, ingeniero alimentario Perú">
-    <meta name="author" content="Ing. Jesús Enmanuel Terrones Ninahuamán - CIP 407153">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://ing-jesus-terrones-consultoria.netlify.app/">
-    
-    <!-- Favicon personalizado NL -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231d4ed8'/><text x='50%' y='54%' dominant-baseline='central' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='48'>NL</text></svg>">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Íconos FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Fuente Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <style>
-        body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninalabs.consultoria | Ing. Jesús Enmanuel Terrones Ninahuamán - Consultoría Alimentaria</title>
+  <meta name="description" content="Consultoría digital en Ingeniería Alimentaria en todo el Perú. Certificados de manipulación con QR, Planes HACCP, BPM, PHS, Registro Sanitario DIGESA, Etiquetado y Auditoría de Documentos Extensos. Primera consulta gratuita." />
+  <link rel="canonical" href="https://ninalabs.com/" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .glass-nav {
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(10px);
+    }
+  </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
 
-    <!-- Barra de Navegación -->
-    <header class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
-            <a href="#" class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-xl bg-blue-700 flex items-center justify-center text-white font-extrabold text-lg shadow-md">
-                    NL
-                </div>
-                <div>
-                    <span class="block font-extrabold text-slate-900 leading-none text-base sm:text-lg">Ing. Jesús Enmanuel Terrones Ninahuamán</span>
-                    <span class="block text-xs font-bold text-blue-700 tracking-wider uppercase mt-0.5">Nina Labs Consultoría Perú • CIP 407153</span>
-                </div>
-            </a>
-            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
-                <a href="#certificados" class="hover:text-blue-700 transition">Certificados BPM/PHS</a>
-                <a href="#manuales" class="hover:text-blue-700 transition">Manuales Sanitarios</a>
-                <a href="#rubros" class="hover:text-blue-700 transition">Rubros</a>
-                <a href="#respaldo" class="hover:text-blue-700 transition">Respaldo CIP</a>
-            </nav>
-            <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20vengo%20de%20su%20p%C3%A1gina%20web%20y%20deseo%20informaci%C3%B3n%20sobre%20certificados%20y%20manuales%20sanitarios." target="_blank" class="bg-blue-700 hover:bg-blue-800 text-white px-4 py-2.5 rounded-xl font-bold text-sm shadow-md transition flex items-center gap-2">
-                <i class="fa-brands fa-whatsapp text-lg"></i>
-                <span>Cotizar Ahora</span>
-            </a>
+  <!-- Barra de Navegación -->
+  <header class="glass-nav sticky top-0 z-50 border-b border-slate-800 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-emerald-500 flex items-center justify-center font-extrabold text-slate-950 text-lg shadow-md">
+          N
         </div>
-    </header>
-
-    <!-- Portada Principal (Hero) -->
-    <section class="pt-32 pb-20 md:pt-40 md:pb-28 bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 text-white relative overflow-hidden">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
-            <div>
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-blue-300 text-xs font-bold uppercase tracking-wider mb-6">
-                    <i class="fa-solid fa-shield-halved"></i> Ingeniero Alimentario CIP 407153 • Atención a todo el Perú
-                </span>
-                <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-6">
-                    Asesoría, Certificados y <span class="text-amber-400">Manuales Sanitarios</span>
-                </h1>
-                <p class="text-slate-300 text-lg mb-8 leading-relaxed">
-                    Soy el <strong>Ing. Jesús Enmanuel Terrones Ninahuamán (CIP 407153)</strong>, director de <strong>Nina Labs Consultoría Perú</strong>. Capacitamos a tu personal y elaboramos tus <strong>Certificados y Manuales Sanitarios (BPM, PHS, Inocuidad y HACCP)</strong> 100% alineados a la normativa peruana vigente (MINSA, DIGESA y Municipalidades).
-                </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20cotizar%20certificados%20de%20capacitaci%C3%B3n%20o%20manuales%20BPM/PHS%20para%20mi%20negocio." target="_blank" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-7 py-4 rounded-xl text-center shadow-lg transition flex items-center justify-center gap-3 text-base">
-                        <i class="fa-brands fa-whatsapp text-xl"></i> Atención por WhatsApp
-                    </a>
-                    <a href="#certificados" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-7 py-4 rounded-xl text-center border border-white/15 transition">
-                        Ver Servicios
-                    </a>
-                </div>
-                <div class="mt-10 grid grid-cols-3 gap-4 pt-8 border-t border-white/10 text-center sm:text-left">
-                    <div>
-                        <p class="text-2xl font-extrabold text-amber-400">CIP 407153</p>
-                        <p class="text-xs text-slate-300">Ingeniero Colegiado</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl font-extrabold text-amber-400">Con QR</p>
-                        <p class="text-xs text-slate-300">Verificación digital</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl font-extrabold text-amber-400">@nina.labs</p>
-                        <p class="text-xs text-slate-300">Cobertura nacional</p>
-                    </div>
-                </div>
-            </div>
-            <div class="relative">
-                <div class="bg-gradient-to-tr from-blue-600 to-amber-400 rounded-3xl p-1 shadow-2xl">
-                    <div class="bg-slate-900 rounded-[22px] p-6 sm:p-8">
-                        <div class="flex items-center gap-4 mb-6">
-                            <div class="w-14 h-14 rounded-2xl bg-blue-600 flex items-center justify-center text-white text-2xl font-bold">
-                                <i class="fa-solid fa-file-shield"></i>
-                            </div>
-                            <div>
-                                <h2 class="font-bold text-lg text-white">Documentación para Fiscalización</h2>
-                                <p class="text-sm text-amber-400">Normativa Sanitaria Peruana (RM 822 / DS 007)</p>
-                            </div>
-                        </div>
-                        <ul class="space-y-4 text-sm text-slate-200">
-                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-xl">
-                                <i class="fa-solid fa-circle-check text-amber-400 text-lg mt-0.5"></i>
-                                <div>
-                                    <strong class="block text-white">Certificados BPM (Buenas Prácticas de Manipulación)</strong>
-                                    Obligatorio para todo el personal que manipula alimentos y bebidas.
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-xl">
-                                <i class="fa-solid fa-circle-check text-amber-400 text-lg mt-0.5"></i>
-                                <div>
-                                    <strong class="block text-white">Certificados PHS e Inocuidad Alimentaria</strong>
-                                    Programa de Higiene y Saneamiento, ETAs, PEPS y Control de Plagas.
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-xl">
-                                <i class="fa-solid fa-circle-check text-amber-400 text-lg mt-0.5"></i>
-                                <div>
-                                    <strong class="block text-white">Manuales BPM, PHS y Plan HACCP Personalizados</strong>
-                                    Elaborados a medida de tu RUC, flujo de trabajo y formatos de control.
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-3 bg-white/5 p-3.5 rounded-xl">
-                                <i class="fa-solid fa-circle-check text-amber-400 text-lg mt-0.5"></i>
-                                <div>
-                                    <strong class="block text-white">Firma de Ingeniero Alimentario + Código QR</strong>
-                                    Firmado por el Ing. Jesús Enmanuel Terrones Ninahuamán (CIP 407153).
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+        <div>
+          <span class="font-bold text-lg tracking-tight block leading-none">Ninalabs<span class="text-emerald-400">.consultoria</span></span>
+          <span class="text-[11px] text-slate-400 tracking-wider uppercase">Ingeniería Alimentaria • CIP 407153</span>
         </div>
-    </section>
+      </a>
 
-    <!-- Servicios Principales -->
-    <section id="certificados" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Nina Labs Consultoría Perú</span>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Servicios de Ingeniería y Consultoría Alimentaria</h2>
-            <p class="text-slate-600 mt-4">Protege tu negocio frente a inspecciones inopinadas de la Municipalidad, Ministerio de Salud (MINSA) y DIGESA con documentación técnica firmada por Ingeniero Alimentario colegiado.</p>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#auditoria-ia" class="hover:text-emerald-400 transition">Auditoría de Expedientes</a>
+        <a href="#servicios" class="hover:text-emerald-400 transition">Servicios Firmables</a>
+        <a href="#videos" class="hover:text-emerald-400 transition">Videos Educativos</a>
+        <a href="#ceo" class="hover:text-emerald-400 transition">Sobre el Ingeniero</a>
+      </nav>
+
+      <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20vengo%20de%20la%20web%20Ninalabs.consultoria%20y%20deseo%20mi%20consulta%20gratuita."
+         target="_blank" rel="noopener noreferrer"
+         class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-lg transition shadow-lg shadow-emerald-500/20">
+        Consulta Gratuita
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Principal (Enfoque en Cierre y Consulta Gratuita) -->
+  <section id="inicio" class="bg-slate-900 text-white pt-14 pb-20 sm:pt-20 sm:pb-28 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:20px_20px]"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold px-3.5 py-1.5 rounded-full mb-6">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Atención 100 % Digital en todo el Perú • Ingeniero Colegiado CIP N° 407153
         </div>
 
-        <div class="grid md:grid-cols-2 gap-8" id="manuales">
-            <!-- Servicio 1 -->
-            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-xl hover:border-blue-600/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-certificate"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Capacitación y Certificados BPM / PHS</h3>
-                    <p class="text-slate-600 leading-relaxed mb-6">
-                        Capacitación para manipuladores de alimentos y emisión de certificados oficiales de doble cara (anverso y reverso con calificaciones, temario técnico, base legal y código QR de validación) firmados por el Ing. Jesús Enmanuel Terrones Ninahuamán (CIP 407153).
-                    </p>
-                </div>
-                <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20informaci%C3%B3n%20sobre%20los%20Certificados%20BPM%20y%20PHS." target="_blank" class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-800">
-                    Solicitar certificados por WhatsApp <i class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-            </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">
+          Documentación Sanitaria, Certificaciones y <span class="text-emerald-400">Auditoría Técnica</span> lista para fiscalización.
+        </h1>
 
-            <!-- Servicio 2 -->
-            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-xl hover:border-blue-600/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-book-medical"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Elaboración de Manuales BPM y PHS</h3>
-                    <p class="text-slate-600 leading-relaxed mb-6">
-                        Redactamos tus Manuales de Buenas Prácticas de Manipulación (BPM) y Programa de Higiene y Saneamiento (PHS) 100% adaptados a tu negocio, incluyendo todos los formatos de registro diario exigidos por los inspectores municipales.
-                    </p>
-                </div>
-                <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20cotizar%20la%20elaboraci%C3%B3n%20de%20mis%20Manuales%20BPM%20y%20PHS." target="_blank" class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-800">
-                    Cotizar manuales por WhatsApp <i class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-            </div>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+          Evita multas, clausuras municipales y observaciones de DIGESA o SANIPES. Dirigido por el <strong class="text-white">Ing. Jesús Enmanuel Terrones Ninahuamán</strong>, elaboramos, revisamos y firmamos tus expedientes sanitarios de forma rápida y remota.
+        </p>
 
-            <!-- Servicio 3 -->
-            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-xl hover:border-blue-600/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-truck-fast"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Certificación en Transporte y Almacenamiento</h3>
-                    <p class="text-slate-600 leading-relaxed mb-6">
-                        Capacitación y certificación en Buenas Prácticas de Almacenamiento (BPA), cadena de frío, estiba, higiene de vehículos y transporte sanitario de alimentos perecibles y no perecibles.
-                    </p>
-                </div>
-                <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20informaci%C3%B3n%20sobre%20certificados%20para%20Transporte%20y%20Almacenamiento." target="_blank" class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-800">
-                    Consultar por WhatsApp <i class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-            </div>
-
-            <!-- Servicio 4 -->
-            <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-200 hover:shadow-xl hover:border-blue-600/40 transition flex flex-col justify-between">
-                <div>
-                    <div class="w-14 h-14 rounded-2xl bg-blue-50 text-blue-700 flex items-center justify-center text-2xl mb-6">
-                        <i class="fa-solid fa-industry"></i>
-                    </div>
-                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Planes HACCP y Trámites DIGESA (PGH)</h3>
-                    <p class="text-slate-600 leading-relaxed mb-6">
-                        Diseño e implementación del Sistema de Análisis de Peligros y Puntos Críticos de Control (HACCP), Principios Generales de Higiene (PGH) y asesoría para Registros Sanitarios ante DIGESA.
-                    </p>
-                </div>
-                <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20asesor%C3%ADa%20sobre%20HACCP%20o%20tr%C3%A1mites%20DIGESA." target="_blank" class="inline-flex items-center gap-2 text-blue-700 font-bold hover:text-blue-800">
-                    Consultar por WhatsApp <i class="fa-solid fa-arrow-right text-sm"></i>
-                </a>
-            </div>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20quiero%20agendar%20mi%20PRIMERA%20CONSULTA%20GRATUITA%20para%20mi%20negocio."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-7 py-4 rounded-xl text-base transition shadow-xl shadow-emerald-500/25">
+            Solicitar Primera Consulta Gratuita
+          </a>
+          <a href="#servicios"
+             class="inline-flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-white font-semibold px-7 py-4 rounded-xl text-base border border-slate-700 transition">
+            Ver Todos los Servicios
+          </a>
         </div>
-    </section>
 
-    <!-- Rubros que atendemos -->
-    <section id="rubros" class="py-16 bg-slate-900 text-white">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
-            <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Base Legal Específica por Giro</span>
-            <h2 class="text-3xl font-extrabold mt-2 mb-10">Atendemos todos los Rubros Alimentarios del Perú</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm font-semibold">
-                <div class="bg-white/5 border border-white/10 p-5 rounded-2xl">
-                    <i class="fa-solid fa-utensils text-amber-400 text-2xl mb-2 block"></i>
-                    Restaurantes, Pollerías, Cevicherías y Cafeterías (RM 822-2018)
-                </div>
-                <div class="bg-white/5 border border-white/10 p-5 rounded-2xl">
-                    <i class="fa-solid fa-bread-slice text-amber-400 text-2xl mb-2 block"></i>
-                    Panaderías, Pastelerías y Galleterías (RM 1020-2010)
-                </div>
-                <div class="bg-white/5 border border-white/10 p-5 rounded-2xl">
-                    <i class="fa-solid fa-store text-amber-400 text-2xl mb-2 block"></i>
-                    Minimarkets, Bodegas, Mercados y Autoservicios (RM 282-2003)
-                </div>
-                <div class="bg-white/5 border border-white/10 p-5 rounded-2xl">
-                    <i class="fa-solid fa-boxes-stacked text-amber-400 text-2xl mb-2 block"></i>
-                    Plantas Procesadoras, Almacenes y Transporte (DS 007-98-SA)
-                </div>
-            </div>
+        <!-- Métricas de Confianza -->
+        <div class="grid grid-cols-3 gap-4 sm:gap-8 mt-12 pt-8 border-t border-slate-800 text-left">
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-emerald-400">100%</p>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1">Gestión virtual y entrega con firma digital y QR</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-white">24-48h</p>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1">Emisión rápida de certificados y diagnósticos</p>
+          </div>
+          <div>
+            <p class="text-2xl sm:text-3xl font-extrabold text-emerald-400">Gratis</p>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1">Primera evaluación de tu caso por WhatsApp</p>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- Respaldo Profesional -->
-    <section id="respaldo" class="py-20 bg-white border-b border-slate-200">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-5">
-                <div class="bg-gradient-to-br from-blue-900 to-slate-900 text-white rounded-3xl p-8 shadow-xl">
-                    <div class="w-16 h-16 rounded-2xl bg-amber-400 text-slate-950 font-extrabold text-2xl flex items-center justify-center mb-6">
-                        NL
-                    </div>
-                    <h3 class="text-2xl font-bold mb-1">Ing. Jesús Enmanuel Terrones Ninahuamán</h3>
-                    <p class="text-amber-400 font-bold text-sm mb-4">Ingeniero Alimentario • CIP N° 407153</p>
-                    <p class="text-slate-300 text-sm leading-relaxed mb-6">
-                        Director de <strong>Nina Labs Consultoría Perú</strong>. Todos nuestros certificados de capacitación y manuales sanitarios cuentan con sustento normativo vigente y firma de Ingeniero Alimentario colegiado y habilitado por el Colegio de Ingenieros del Perú.
-                    </p>
-                    <div class="flex flex-col gap-3">
-                        <a href="https://www.instagram.com/nina.labs/" target="_blank" class="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 text-white font-bold px-5 py-3 rounded-xl text-sm shadow-md hover:opacity-95 transition">
-                            <i class="fa-brands fa-instagram text-lg"></i> Síguenos en @nina.labs
-                        </a>
-                        <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20Nina%20Labs." target="_blank" class="inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-3 rounded-xl text-sm transition">
-                            <i class="fa-brands fa-whatsapp text-lg text-amber-400"></i> WhatsApp: +51 923 977 696
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="md:col-span-7">
-                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest">Proceso Rápido y 100% Remoto</span>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-6">¿Cómo obtenemos tu certificación o manual?</h2>
-                <div class="space-y-6">
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-800 font-bold flex items-center justify-center shrink-0">1</div>
-                        <div>
-                            <h4 class="font-bold text-lg text-slate-900">Evaluación del Rubro de tu Negocio</h4>
-                            <p class="text-slate-600 text-sm mt-1">Identificamos la normativa exacta que te exige tu Municipalidad o DIGESA según tu giro comercial (Restaurante, Panadería, Almacén, Transporte o Planta).</p>
-                        </div>
-                    </div>
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-800 font-bold flex items-center justify-center shrink-0">2</div>
-                        <div>
-                            <h4 class="font-bold text-lg text-slate-900">Capacitación y Elaboración Documentaria</h4>
-                            <p class="text-slate-600 text-sm mt-1">Brindamos el material formativo para tu personal y redactamos tus documentos con tus datos empresariales (RUC, Razón Social y Dirección).</p>
-                        </div>
-                    </div>
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-800 font-bold flex items-center justify-center shrink-0">3</div>
-                        <div>
-                            <h4 class="font-bold text-lg text-slate-900">Entrega Digital en Alta Resolución Lista para Imprimir</h4>
-                            <p class="text-slate-600 text-sm mt-1">Recibe tus certificados con código QR de verificación y tus manuales listos para presentar ante cualquier fiscalización sanitaria en todo el Perú.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Llamado a la acción -->
-    <section class="py-20 max-w-5xl mx-auto px-4 sm:px-6">
-        <div class="bg-gradient-to-r from-blue-800 to-slate-900 rounded-3xl p-8 sm:p-12 text-white text-center shadow-2xl">
-            <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">¿Tienes una inspección sanitaria próxima?</h2>
-            <p class="text-blue-100 max-w-xl mx-auto mb-8 text-lg">
-                Escríbenos ahora por WhatsApp al <strong>+51 923 977 696</strong> y obtén tus certificados BPM, PHS, Inocuidad Alimentaria o Manuales Sanitarios hoy mismo.
+  <!-- Servicio Estrella: Revisión de Archivos Extensos y Consulta Gratuita -->
+  <section id="auditoria-ia" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-7 sm:p-12 text-white shadow-2xl border border-slate-700">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7">
+            <span class="inline-block bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+              Servicio Diferencial • Análisis Profundo
+            </span>
+            <h2 class="text-2xl sm:text-4xl font-extrabold leading-tight mb-4">
+              ¿Tienes expedientes extensos, manuales antiguos o un acta de observación?
+            </h2>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+              Envíanos tus PDFs, manuales HACCP, expedientes de Registro Sanitario, bases de licitación o actas municipales (sin importar cuántas páginas tengan). Analizamos el documento completo frente a la normativa peruana vigente (MINSA, DIGESA, SANIPES, INACAL) y te entregamos un diagnóstico exacto con las correcciones listas para firmar.
             </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20necesito%20cotizar%20certificados%20o%20manuales%20sanitarios%20para%20mi%20negocio." target="_blank" class="bg-amber-400 text-slate-950 hover:bg-amber-300 font-extrabold px-8 py-4 rounded-xl shadow-lg transition inline-flex items-center justify-center gap-3 text-base">
-                    <i class="fa-brands fa-whatsapp text-2xl"></i> WhatsApp: 923 977 696
-                </a>
-                <a href="https://www.instagram.com/nina.labs/" target="_blank" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-8 py-4 rounded-xl transition inline-flex items-center justify-center gap-3 text-base">
-                    <i class="fa-brands fa-instagram text-xl"></i> Instagram @nina.labs
-                </a>
-            </div>
-        </div>
-    </section>
+            <ul class="space-y-3 text-sm text-slate-200 mb-8">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Revisión integral de documentos extensos:</strong> Detectamos vacíos normativos, errores en Puntos Críticos de Control (PCC) y formatos desactualizados en tiempo récord.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Levantamiento de observaciones urgentes:</strong> Respuesta técnica ante actas de inspección municipal o notificaciones VUCE.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span>
+                <span><strong>Diagnóstico remoto por fotos y video:</strong> Envía fotos de tu cocina, planta o almacén y recibe un informe de brechas antes de que llegue el inspector.</span>
+              </li>
+            </ul>
+            <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20tengo%20un%20documento%20o%20expediente%20extenso%20que%20necesito%20revisar%20y%20quiero%20aprovechar%20la%20consulta%20gratuita."
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-xl text-sm sm:text-base transition">
+              Enviar Documento para Revisión Gratuita Inicial →
+            </a>
+          </div>
 
-    <!-- Pie de página -->
-    <footer class="bg-slate-950 text-slate-400 py-10 text-center text-sm">
-        <div class="max-w-6xl mx-auto px-4">
-            <p class="font-bold text-white text-base mb-1">Ing. Jesús Enmanuel Terrones Ninahuamán | NINA LABS CONSULTORÍA PERÚ</p>
-            <p class="mb-3">Certificados BPM • PHS • Inocuidad Alimentaria • Manuales Sanitarios • Planes HACCP</p>
-            <p class="mb-4 text-amber-400 font-semibold">Ing. Alimentario CIP 407153 | WhatsApp: +51 923 977 696 | IG: @nina.labs</p>
-            <p class="text-xs text-slate-500">© 2026 Nina Labs Consultoría Perú. Atención remota a nivel nacional.</p>
+          <div class="lg:col-span-5 bg-slate-950/60 border border-slate-700/80 rounded-2xl p-6">
+            <h3 class="font-bold text-lg text-emerald-400 mb-4">¿Cómo funciona nuestra consulta remota?</h3>
+            <ol class="space-y-4 text-sm text-slate-300">
+              <li class="flex gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center shrink-0">1</span>
+                <div><strong class="text-white block">Escríbenos por WhatsApp:</strong> Cuéntanos tu rubro (restaurante, chifa, panadería, dark kitchen, planta) o adjunta tu archivo/acta.</div>
+              </li>
+              <li class="flex gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center shrink-0">2</span>
+                <div><strong class="text-white block">Evaluación sin costo:</strong> Revisamos qué te exige exactamente la ley y qué documentos necesitas.</div>
+              </li>
+              <li class="flex gap-3">
+                <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center shrink-0">3</span>
+                <div><strong class="text-white block">Entrega firmada y validada:</strong> Recibes tus planes, certificados con QR o expedientes listos para presentar.</div>
+              </li>
+            </ol>
+          </div>
         </div>
-    </footer>
+      </div>
+    </div>
+  </section>
 
-    <!-- Botón Flotante de WhatsApp -->
-    <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Enmanuel,%20deseo%20informaci%C3%B3n%20sobre%20certificados%20BPM/PHS%20y%20manuales%20sanitarios." target="_blank" aria-label="Contactar por WhatsApp" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 transition transform hover:scale-110">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+  <!-- Catálogo Completo de Servicios Firmables -->
+  <section id="servicios" class="py-16 sm:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">Catálogo Oficial • Firma CIP N° 407153</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">
+          Servicios de Ingeniería Alimentaria
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base">
+          Todos nuestros servicios se gestionan de forma virtual con validez legal ante Municipalidades, DIRIS, MINSA, DIGESA, SANIPES y OSCE.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Servicio 1 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">🎓</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Certificado de Manipulación de Alimentos y BPM</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Capacitación virtual con evaluación y emisión de certificado con código QR verificable, firma y sello de Ingeniero Colegiado. Indispensable para restaurantes, chifas, pollerías, bodegas, dark kitchens y cafeterías.
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20deseo%20cotizar%20el%20Certificado%20de%20Manipulaci%C3%B3n%20de%20Alimentos%20con%20QR."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Cotizar Certificado →
+          </a>
+        </div>
+
+        <!-- Servicio 2 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">📋</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Manuales BPM, PHS y Certificación PGH</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Elaboración personalizada de Buenas Prácticas de Manufactura (BPM), Programa de Higiene y Saneamiento (PHS / POES), formatos de control diario y expedientes para Principios Generales de Higiene (PGH - DIGESA).
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20necesito%20informaci%C3%B3n%20sobre%20Manual%20BPM,%20PHS%20o%20PGH."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Cotizar BPM / PHS →
+          </a>
+        </div>
+
+        <!-- Servicio 3 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">🛡️</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Diseño y Validación de Plan HACCP</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Implementación, actualización y firma de Planes HACCP para plantas procesadoras, panificadoras, concesionarios de alimentos y servicios de catering. Incluye análisis de peligros, PCC y trazabilidad.
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20deseo%20cotizar%20un%20Plan%20HACCP."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Cotizar Plan HACCP →
+          </a>
+        </div>
+
+        <!-- Servicio 4 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">🏛️</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Registro Sanitario (DIGESA / SANIPES)</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Gestión 100 % digital vía VUCE para alimentos y bebidas industrializados. Armado de memoria descriptiva, flujograma, ficha técnica, codificación de lote y estudio teórico de vida útil.
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20necesito%20asesor%C3%ADa%20para%20tramitar%20un%20Registro%20Sanitario."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Consultar Registro Sanitario →
+          </a>
+        </div>
+
+        <!-- Servicio 5 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">🏷️</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Etiquetado Nutricional y Octógonos</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Cálculo de tabla nutricional a partir de tu formulación, declaración de alérgenos, lista de ingredientes y evaluación de advertencias publicitarias (octógonos) según normas INDECOPI e INACAL.
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20necesito%20revisi%C3%B3n%20de%20etiquetado%20nutricional%20y%20oct%C3%B3gonos."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Cotizar Etiquetado →
+          </a>
+        </div>
+
+        <!-- Servicio 6 -->
+        <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl mb-4">📑</div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Licitaciones, Homologación y Layout</h3>
+            <p class="text-sm text-slate-600 mb-4">
+              Preparación y firma de expedientes sanitarios para proveedores del Estado (OSCE / programas sociales), homologación ante supermercados y diseño de flujo sanitario de planta o cocina.
+            </p>
+          </div>
+          <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20necesito%20apoyo%20t%C3%A9cnico%20para%20licitaci%C3%B3n,%20homologaci%C3%B3n%20o%20layout."
+             target="_blank" rel="noopener noreferrer"
+             class="w-full text-center bg-slate-900 hover:bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm transition">
+            Consultar Expediente →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de Videos Oficiales de YouTube (Nina Labs) -->
+  <section id="videos" class="py-16 sm:py-20 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest">Canal Oficial • Nina Labs</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Guías y Consejos en Video</h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+            Aprende cómo evitar multas, mantener la cadena de frío/calor y preparar tus manuales BPM y PHS antes de una inspección municipal. Usa el menú superior derecho del reproductor para navegar por todos los videos.
+          </p>
+        </div>
+        <a href="https://youtube.com/@ninalabs-e5n" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-red-600 hover:bg-red-500 text-white font-bold text-sm px-5 py-3 rounded-xl transition shrink-0">
+          Suscribirme a @ninalabs-e5n
+        </a>
+      </div>
+
+      <!-- Reproductor con tus videos reales precargados -->
+      <!-- TIP: Cuando copies tu ID de canal (UC...) desde YouTube Studio y cambies "UC" por "UU", puedes reemplazar el src por:
+           https://www.youtube.com/embed/videoseries?list=UU_TU_ID_AQUI -->
+      <div class="bg-slate-950 p-3 sm:p-4 rounded-2xl border border-slate-800 shadow-2xl">
+        <div class="relative w-full aspect-video rounded-xl overflow-hidden bg-slate-900">
+          <iframe
+            id="youtube-playlist-frame"
+            class="absolute inset-0 w-full h-full"
+            src="https://www.youtube.com/embed/Q6yQ_EnXFG0?playlist=2qh6ChfXVp4,DaNf5ZJC1ac,EUBBdenNL28,PmTQucOiIzY"
+            title="Videos oficiales de Nina Labs - Ninalabs.consultoria"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="flex flex-wrap items-center justify-between gap-3 mt-4 text-xs text-slate-400 px-1">
+          <span>* Incluye tus videos sobre control de temperaturas, Manual BPM, Programa PHS y Certificados QR.</span>
+          <a href="https://youtube.com/@ninalabs-e5n" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline font-semibold">
+            Ver canal completo en YouTube →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perfil del Dueño / CEO -->
+  <section id="ceo" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="bg-slate-50 border border-slate-200 rounded-3xl p-8 sm:p-12 flex flex-col md:flex-row items-center gap-8">
+        <div class="w-24 h-24 sm:w-32 sm:h-32 rounded-2xl bg-slate-900 text-emerald-400 flex items-center justify-center text-3xl sm:text-4xl font-extrabold shrink-0 shadow-lg">
+          JT
+        </div>
+        <div>
+          <span class="text-emerald-600 font-bold text-xs uppercase tracking-wider">Director & Fundador de Ninalabs.consultoria • CIP N° 407153</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1 mb-3">
+            Ing. Jesús Enmanuel Terrones Ninahuamán
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-5">
+            Ingeniero de Alimentos Colegiado y Habilitado (CIP N° 407153), especializado en inocuidad alimentaria, sistemas de gestión de calidad (BPM, PHS, HACCP), asuntos regulatorios ante DIGESA/SANIPES y auditoría documental para emprendedores, restaurantes y plantas procesadoras en todo el Perú.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20me%20gustar%C3%ADa%20conversar%20con%20usted%20sobre%20una%20consultor%C3%ADa."
+               target="_blank" rel="noopener noreferrer"
+               class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-5 py-3 rounded-xl transition">
+              Hablar Directo con el Ingeniero (+51 923 977 696)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 border-t border-slate-900 text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-bold text-white">Ninalabs.consultoria</span> — Ing. Jesús Enmanuel Terrones Ninahuamán (CIP N° 407153)
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="https://youtube.com/@ninalabs-e5n" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">YouTube</a>
+        <a href="https://wa.me/51923977696" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">WhatsApp: +51 923 977 696</a>
+        <span>Perú</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp para Cierre Rápido -->
+  <a href="https://wa.me/51923977696?text=Hola%20Ing.%20Jes%C3%BAs%20Terrones,%20vengo%20de%20la%20web%20Ninalabs.consultoria%20y%20quiero%20mi%20consulta%20gratuita."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-5 py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 transition transform hover:scale-105">
+    <span class="w-2.5 h-2.5 rounded-full bg-slate-950 animate-ping"></span>
+    <span>Consulta Gratis</span>
+  </a>
 
 </body>
 </html>
